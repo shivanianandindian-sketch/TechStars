@@ -1,0 +1,62 @@
+
+.stats{
+
+    padding:100px 8%;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.stat-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(59,130,246,.2);
+
+    border-radius:20px;
+
+    padding:45px;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 30px rgba(59,130,246,.35);
+
+}
+
+.stat-card h2{
+
+    font-size:54px;
+
+    color:#3B82F6;
+
+    text-shadow:0 0 20px #3B82F6;
+
+}
+
+.stat-card p{
+
+    margin-top:15px;
+
+    color:#cbd5e1;
+
+    font-size:18px;
+
+}

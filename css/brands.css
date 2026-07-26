@@ -1,0 +1,119 @@
+.brands{
+
+    padding:100px 0;
+
+    overflow:hidden;
+
+}
+
+.brand-slider{
+
+    width:100%;
+
+    overflow:hidden;
+
+    margin-top:60px;
+
+    position:relative;
+
+}
+
+.brand-track{
+
+    display:flex;
+
+    gap:35px;
+
+    width:max-content;
+
+    animation:scrollBrands 25s linear infinite;
+
+}
+
+.brand-slider:hover .brand-track{
+
+    animation-play-state:paused;
+
+}
+
+.brand-item{
+
+    width:220px;
+
+    height:140px;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(59,130,246,.25);
+
+    transition:.35s;
+
+}
+
+.brand-item:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 35px rgba(59,130,246,.4);
+
+    border-color:#3B82F6;
+
+}
+
+.brand-item i{
+
+    font-size:50px;
+
+    color:#60A5FA;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+}
+
+.brand-item span{
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+.brand-item:hover i{
+
+    transform:scale(1.2);
+
+    text-shadow:0 0 25px #3B82F6;
+
+}
+
+@keyframes scrollBrands{
+
+    from{
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        transform:translateX(-50%);
+
+    }
+
+}

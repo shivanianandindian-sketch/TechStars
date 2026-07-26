@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "name": "ASUS ROG Gaming Laptop",
+    "price": 89999,
+    "oldPrice": 99999,
+    "category": "Laptop",
+    "brand": "ASUS",
+    "rating": 5,
+    "image": "images/products/laptop.jpg",
+    "badge": "NEW"
+  },
+
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S25",
+    "price": 69999,
+    "oldPrice": 79999,
+    "category": "Mobile",
+    "brand": "Samsung",
+    "rating": 5,
+    "image": "images/products/mobile.jpg",
+    "badge": "HOT"
+  },
+
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5",
+    "price": 24999,
+    "oldPrice": 32999,
+    "category": "Audio",
+    "brand": "Sony",
+    "rating": 5,
+    "image": "images/products/headphones.jpg",
+    "badge": "SALE"
+  },
+
+  {
+    "id": 4,
+    "name": "Galaxy Watch 7",
+    "price": 17999,
+    "oldPrice": 22999,
+    "category": "Watch",
+    "brand": "Samsung",
+    "rating": 5,
+    "image": "images/products/watch.jpg",
+    "badge": "BEST"
+  }
+]

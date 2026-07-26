@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechStars</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/categories.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/brands.css">
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="css/stats.css">
+    <link rel="stylesheet" href="css/testimonials.css">
+    <link rel="stylesheet" href="css/newsletter.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/deals.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+    <nav class="navbar">
+
+    <div class="logo">
+        <a href="index.html">
+            <h2>Tech<span>Stars</span></h2>
+        </a>
+    </div>
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search laptops, mobiles, headphones..."
+        >
+
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="#">Deals</a></li>
+
+        <li><a href="#">Contact</a></li>
+
+    </ul>
+
+    <div class="nav-icons">
+
+        <a href="wishlist.html" class="icon-box">
+
+            <i class="fa-regular fa-heart"></i>
+
+            <span id="wishlistCount">0</span>
+
+        </a>
+
+        <a href="cart.html" class="icon-box">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="cartCount">0</span>
+
+        </a>
+
+        <div class="profile-menu">
+
+            <button class="profile-btn">
+
+                <i class="fa-regular fa-user"></i>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </button>
+
+            <div class="dropdown">
+
+                <a href="login.html">Login</a>
+
+                <a href="signup.html">Sign Up</a>
+
+                <a href="#">My Orders</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </nav>
+   
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+
+                Discover The Future Of
+
+                <span>Technology</span>
+
+            </h1>
+
+            <p>
+
+                Shop premium electronics with futuristic innovation.
+                Smartphones, Laptops, Gaming, Audio and Smart Devices
+                all in one place.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#" class="btn-primary">
+
+                    Shop Now
+
+                </a>
+
+                <a href="#" class="btn-secondary">
+
+                    Explore
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="images/hero/earth.png" class="earth">
+
+            <img src="images/hero/laptop.png" class="laptop">
+
+            <img src="images/hero/phone.png" class="phone">
+
+            <img src="images/hero/headphone.png" class="headphones">
+
+            <img src="images/hero/watch.png" class="watch">
+
+        </div>
+
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <div class="section-title">
+
+        <h2>Shop By Category</h2>
+
+        <p>Find your favourite gadgets from premium collections.</p>
+
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h3>Smartphones</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-laptop"></i>
+            <h3>Laptops</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-headphones"></i>
+            <h3>Audio</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-gamepad"></i>
+            <h3>Gaming</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Smart Watches</h3>
+        </div>
+
+        <div class="category-card">
+            <i class="fa-solid fa-camera"></i>
+            <h3>Cameras</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TRENDING PRODUCTS ================= -->
+
+<section class="products">
+
+    <div class="section-title">
+
+        <h2>Trending Products</h2>
+
+        <p>Explore our best-selling electronics.</p>
+
+    </div>
+
+    <div class="product-grid">
+
+        <!-- Product 1 -->
+
+        <div class="product-card">
+
+            <span class="badge">NEW</span>
+
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <img src="images/products/laptop.jpg" alt="Laptop">
+
+            <h3>Gaming Laptop</h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">₹89,999</span>
+
+                <span class="old-price">₹99,999</span>
+
+            </div>
+
+            <button class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Product 2 -->
+
+        <div class="product-card">
+
+            <span class="badge">HOT</span>
+
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <img src="images/products/mobile.jpg" alt="Phone">
+
+            <h3>Flagship Phone</h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">₹69,999</span>
+
+                <span class="old-price">₹79,999</span>
+
+            </div>
+
+            <button class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Product 3 -->
+
+        <div class="product-card">
+
+            <span class="badge">SALE</span>
+
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <img src="images/products/headphones.jpg" alt="Headphones">
+
+            <h3>Wireless Headphones</h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">₹9,999</span>
+
+                <span class="old-price">₹12,999</span>
+
+            </div>
+
+            <button class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Product 4 -->
+
+        <div class="product-card">
+
+            <span class="badge">BEST</span>
+
+            <button class="wishlist-btn">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <img src="images/products/watch.jpg" alt="Watch">
+
+            <h3>Smart Watch</h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+
+                <span class="new-price">₹14,999</span>
+
+                <span class="old-price">₹18,999</span>
+
+            </div>
+
+            <button class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add to Cart
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED BRANDS ================= -->
+
+<section class="brands">
+
+    <div class="section-title">
+
+        <h2>Featured Brands</h2>
+
+        <p>Trusted by the world's leading technology companies.</p>
+
+    </div>
+
+    <div class="brand-slider">
+
+        <div class="brand-track">
+
+            <div class="brand-item"><i class="fa-brands fa-apple"></i><span>Apple</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-mobile-screen-button"></i><span>Samsung</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-laptop"></i><span>ASUS</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-headphones"></i><span>Sony</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-desktop"></i><span>Dell</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-computer"></i><span>Lenovo</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-camera"></i><span>Canon</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-gamepad"></i><span>Logitech</span></div>
+
+            <!-- Duplicate for seamless loop -->
+
+            <div class="brand-item"><i class="fa-brands fa-apple"></i><span>Apple</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-mobile-screen-button"></i><span>Samsung</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-laptop"></i><span>ASUS</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-headphones"></i><span>Sony</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-desktop"></i><span>Dell</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-computer"></i><span>Lenovo</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-camera"></i><span>Canon</span></div>
+
+            <div class="brand-item"><i class="fa-solid fa-gamepad"></i><span>Logitech</span></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="features">
+
+    <div class="section-title">
+
+        <h2>Why Choose TechStars?</h2>
+
+        <p>Experience innovation, reliability and premium shopping like never before.</p>
+
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-truck-fast"></i>
+            </div>
+
+            <h3>Fast Delivery</h3>
+
+            <p>
+                Lightning-fast shipping with real-time order tracking across India.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <h3>100% Genuine Products</h3>
+
+            <p>
+                Every product is sourced directly from trusted brands with official warranty.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-credit-card"></i>
+            </div>
+
+            <h3>Secure Payments</h3>
+
+            <p>
+                Safe checkout with encrypted payment gateways and multiple payment options.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+
+            <h3>24×7 Support</h3>
+
+            <p>
+                Friendly customer support available anytime to help with your purchases.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= LIVE STATS ================= -->
+
+<section class="stats">
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="50000">0</h2>
+
+            <p>Happy Customers</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="12000">0</h2>
+
+            <p>Products Sold</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="150">0</h2>
+
+            <p>Premium Brands</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2 class="counter" data-target="99">0</h2>
+
+            <p>Customer Satisfaction</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+
+        <h2>What Our Customers Say</h2>
+
+        <p>Thousands of happy customers trust TechStars.</p>
+
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <img src="images/users/user1.jpg" alt="">
+
+            <h3>Priya Sharma</h3>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                I ordered a phone and received it within two days.
+                Excellent packaging and genuine product.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/users/user2.jpg" alt="">
+
+            <h3>Rahul Verma</h3>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                The website is extremely easy to use.
+                Checkout was smooth and customer support was amazing.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/users/user3.jpg" alt="">
+
+            <h3>Aman Gupta</h3>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                One of the best online shopping experiences I've had.
+                Definitely shopping again.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FLASH DEALS ================= -->
+
+<section class="deals">
+
+    <div class="section-title">
+        <h2>⚡ Flash Deals</h2>
+        <p>Limited-time offers. Grab them before they're gone!</p>
+    </div>
+
+    <div class="deal-grid">
+
+        <div class="deal-card">
+
+            <span class="discount">-35%</span>
+
+            <img src="images/products/headphones.jpg">
+
+            <h3>Sony WH-1000XM5</h3>
+
+            <div class="price">
+                <span class="new-price">₹24,999</span>
+                <span class="old-price">₹38,999</span>
+            </div>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="deal-card">
+
+            <span class="discount">-20%</span>
+
+            <img src="images/products/watch.jpg">
+
+            <h3>Galaxy Watch 7</h3>
+
+            <div class="price">
+                <span class="new-price">₹17,999</span>
+                <span class="old-price">₹22,999</span>
+            </div>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="deal-card">
+
+            <span class="discount">-15%</span>
+
+            <img src="images/products/laptop.jpg">
+
+            <h3>ASUS ROG Laptop</h3>
+
+            <div class="price">
+                <span class="new-price">₹89,999</span>
+                <span class="old-price">₹1,04,999</span>
+            </div>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="newsletter">
+
+    <h2>Stay Updated</h2>
+
+    <p>Get exclusive offers and latest tech news.</p>
+
+    <div class="newsletter-box">
+
+        <input
+            type="email"
+            placeholder="Enter your email address"
+        >
+
+        <button>
+
+            Subscribe
+
+        </button>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+
+<h2>TechStars</h2>
+
+<p>Your trusted destination for premium electronics and futuristic technology.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Deals</a>
+
+</div>
+
+<div>
+
+<h3>Support</h3>
+
+<a href="#">Help Centre</a>
+<a href="#">Shipping</a>
+<a href="#">Returns</a>
+
+</div>
+
+<div>
+
+<h3>Follow Us</h3>
+
+<div class="social">
+
+<i class="fa-brands fa-facebook"></i>
+
+<i class="fa-brands fa-instagram"></i>
+
+<i class="fa-brands fa-linkedin"></i>
+
+<i class="fa-brands fa-x-twitter"></i>
+
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 TechStars. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+
+</html>
